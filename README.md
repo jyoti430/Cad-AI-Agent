@@ -147,3 +147,9 @@ http://localhost:5173
 * Multi-CAD Format Support
 * Cloud Deployment
 * Design Optimization Suggestions
+
+---
+
+## Team Project
+
+This project was developed as a team project. I am publishing it here as part of my portfolio and learning journey.
